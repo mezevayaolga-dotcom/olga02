@@ -1,0 +1,20 @@
+body {
+  background:#000000;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.fon{
+  color:#ffffff;
+  background-color: rgb(55, 55, 55);
+  border-radius:50px;
+  padding:10px 20px;
+  font-size: 20px;
+  margin: 200px;
+}
+.button {
+color: #87d1dd;
+text-decoration:none ;
+}
+@media screen and (max-wight:689px){
+  
+  
+} 

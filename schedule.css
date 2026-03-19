@@ -1,0 +1,46 @@
+@media(max-width: 796px){
+  
+}
+body{
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    margin: 0;
+}
+.header{
+    padding: 20px;
+    text-align: center;
+    background: #222;
+}
+.header nav a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+.header nav a:hover{
+    text-decoration: underline;
+}
+.table-container{
+    padding: 20px;
+    overflow-x: auto;
+}
+.schedule{
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+}
+.schedule th, .schedule td{
+    border: 1px solid #555;
+    padding: 10px;
+    text-align: center;
+    width: 60px;
+    height: 60px;
+}
+.schedule th{
+    background: #333;
+}
+.schedule td.full{
+    background: #800000; 
+    color: #fff;
+    font-weight: bold;
+}

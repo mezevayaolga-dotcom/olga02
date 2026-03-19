@@ -1,0 +1,88 @@
+body {
+  background:#000000;
+  color: rgb(255, 255, 255);
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+}
+@media screen and (max-wight:689px){
+  
+  
+} 
+.header{
+background: rgb(55, 55, 55);
+padding:20px;
+text-align:center;
+}
+.header nav{
+margin-top:10px;
+}
+.header a{
+color:rgb(255, 255, 255);
+margin:0 10px;
+text-decoration:none;
+}
+
+
+
+
+
+.container{
+max-width:800px;
+margin:auto;
+padding:30px;
+}
+h1{
+text-align:center;
+}
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+input, select{
+padding:10px;
+border-radius:6px;
+border:none;
+}
+.gender{
+display:flex;
+gap:20px;
+}
+.photo{
+border:2px dashed #555;
+padding:20px;
+text-align:center;
+}
+button{
+padding:12px;
+background:#66868b;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+button:hover{
+background:#c4c4c4;
+}
+.extra{
+  background-color: rgb(55, 55, 55);
+  border:1px solid #444;
+  padding:15px;
+  border-radius:8px;
+}
+.actions{
+display:flex;
+gap:10px;
+}
+.message{
+    display: none; 
+    font-weight: bold;
+}
+.message-success{
+    color: #4caf50; 
+}
+.message-error{
+    color: #ff4b4b; 
+}
+
+

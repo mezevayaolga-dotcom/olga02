@@ -1,0 +1,81 @@
+<html>
+    <head>
+        <title>Регистрация</title>
+        <link rel="stylesheet" href="reg.css">
+        
+    </head>
+    <body>
+         <header class="header">
+
+            <h1>Регистрация</h1>
+
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="schedule.html">Расписание</a>
+                <a href="tour.html">Экскурсия</a>
+                
+            </nav>
+
+        </header>
+        <div class="container">
+            
+            <form id="regForm">
+                <label>Email</label>
+                <input type="email" required>
+                <label>Имя</label>
+                <input type="text" required>
+                <label>Фамилия</label>
+                <input type="text" required>
+                <label>Возраст (числом)</label>
+                <input type="number" min="1" max="100" required>
+                <label>Возраст (ползунок)</label>
+                <input type="range" min="1" max="120">
+                <label>Пол</label>
+                
+                <div class="gender">
+                    <label><input type="radio" name="gender" required> Мужской</label>
+                    <label><input type="radio" name="gender"> Женский</label>
+                </div>
+                <label>Пароль</label>
+                <input type="password" required>
+                <label>Повтор пароля</label>
+                <input type="password" required>
+                <label>Фото</label>
+                <div class="photo">
+                    <input type="file" accept="image/*" required>
+                </div>
+                <label>
+                    <input type="checkbox" required>Согласен на обработку персональных данных
+                </label>
+                <div class="extra">
+                    <h3>Дополнительный участник</h3>
+                    <label>Фамилия</label>
+                    <input type="text">
+                    <label>Имя</label>
+                    <input type="text"><br>
+                    <label>Возраст</label>
+                    <input type="number">
+                    <label>Пол</label>
+
+                    <select>
+                        <option>Мужской</option>
+                        <option>Женский</option>
+                    </select>
+                </div>
+                <div class="actions">
+                    <button type="button">Добавить участника</button>
+                    <button type="button">Удалить участника</button>
+                </div>
+                <button type="submit">Зарегистрироваться</button>
+
+                <p id="successMsg" class="message message-success">Регистрация прошла успешно!</p>
+                <p id="emptyMsg" class="message message-error">Ошибка: заполните все обязательные поля.</p>
+                <p id="passwordMsg" class="message message-error">Ошибка: пароли не совпадают.</p>
+            </form>
+
+        </div>
+        <script src="reg.js"></script>
+        <img align="center"src="reklama.png">
+
+    </body>
+</html>

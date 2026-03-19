@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>Личный кабинет</title>
+        <link rel="stylesheet" href="account.css">
+    </head>
+
+    <body>
+
+        <header class="header">
+
+            <h1>Личный кабинет</h1>
+
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="schedule.html">Расписание</a>
+                <a href="tour.html">Экскурсия</a>
+                <a href="#" class="logout">Выход</a>
+            </nav>
+
+        </header>
+
+        <section class="account">
+
+            <h2>Запись на экскурсию</h2>
+
+            <form class="account-form">
+
+                <label>Экскурсия</label>
+                <select required>
+                    <option value="">Выберите экскурсию</option>
+                    <option>Набережная Волги</option>
+                    <option>Поля</option>
+                    <option>Исторический маршрут</option>
+                    <option>Ночной Нижний</option>
+                    <option>знакомство со столицей Приволжья</option>
+                </select>
+
+                <label>Дата</label>
+                <input type="date" required>
+
+                <label>Время</label>
+                <select required>
+                    <option>9:00</option>
+                    <option>10:00</option>
+                    <option>11:00</option>
+                    <option>12:00</option>
+                    <option>13:00</option>
+                    <option>14:00</option>
+                    <option>15:00</option>
+                    <option>16:00</option>
+                    <option>17:00</option>
+                    <option>18:00</option>
+                    <option>19:00</option>
+                    <option>20:00</option>
+                    <option>21:00</option>
+                </select>
+
+                <label>Количество человек</label>
+                <input type="number" min="1" max="20" required>
+
+                <button type="submit" class="btn">Записаться</button>
+
+            </form>
+
+        </section>
+
+    </body>
+</html>
